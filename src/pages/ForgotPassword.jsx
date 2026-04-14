@@ -21,12 +21,12 @@ export default function ForgotPassword() {
 
   if (isPinterest) {
     logoSrc = '/assets/seraxa-logo-gradient.png';
-    logoStyle = { height: '140px', maxWidth: '300px' }; // Max scale to compensate for padding
+    logoStyle = { height: '130px', maxWidth: '250px' }; 
   } else if (isSoft) {
     logoSrc = '/assets/seraxa-logo-soft.png';
-    logoStyle = { height: '130px', maxWidth: '280px' }; // Max scale to compensate for padding
+    logoStyle = { height: '95px', maxWidth: '210px' }; 
   } else if (isDark) {
-    logoStyle = { height: '80px', maxWidth: '240px', filter: 'invert(1) brightness(1.5)' };
+    logoStyle = { height: '120px', maxWidth: '240px', filter: 'invert(1) brightness(1.5)' };
   }
 
   async function handleSubmit(e) {
@@ -61,11 +61,11 @@ export default function ForgotPassword() {
       <div className="card" style={{ width: '100%', maxWidth: 400, padding: 40 }}>
         <div style={{ textAlign: 'center', marginBottom: 25 }}>
           <div style={{ 
-            height: '140px', // Uniform container height
+            height: '140px', 
             display: 'flex', 
             alignItems: 'center', 
             justifyContent: 'center',
-            marginBottom: '12px'
+            marginBottom: '5px'
           }}>
             <img 
               src={logoSrc} 

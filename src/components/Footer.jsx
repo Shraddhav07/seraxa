@@ -81,7 +81,7 @@ export default function Footer() {
             Instagram
           </a>
           <a
-            href="https://github.com"
+            href="https://github.com/Shraddhav07/seraxa"
             target="_blank"
             rel="noopener noreferrer"
             style={{ textDecoration: 'none', fontSize: 13, color: 'var(--text)', fontWeight: 600 }}
